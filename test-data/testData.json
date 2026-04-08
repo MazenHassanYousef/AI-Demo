@@ -1,0 +1,12 @@
+{
+  "loginData": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "newUser": {
+    "userRole": "Admin",
+    "status": "Enabled",
+    "employeeNameHint": "a",
+    "password": "Test@1234!"
+  }
+}
